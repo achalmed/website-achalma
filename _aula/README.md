@@ -10,6 +10,16 @@ catálogo, cursos, lecciones, materiales, autoevaluaciones, vídeos y simuladore
 cada pub para el texto de las lecciones y los artículos, `simuladores` para los modelos, `divulgacion` para los vídeos). La arquitectura y las
 decisiones están en `web/docs/plataforma-educativa.md`.
 
+![La portada del aula de un pub: el curso que se está leyendo, con su sección y su progreso, y las cifras del currículo](docs/img/inicio-methodica-claro.webp)
+
+![Una lección con el temario del curso a la izquierda, el índice de la página a la derecha y el código con su botón de copiar](docs/img/leccion-codigo-tabla-claro.webp)
+
+![La paleta de búsqueda (Ctrl+K): cursos y lecciones filtrados mientras se escribe, con su tema y su número](docs/img/paleta-busqueda-claro.webp)
+
+![Un simulador dentro de la lección, a 375 px: el modelo IS-LM se recalcula en el navegador con el mismo código Python del laboratorio](docs/img/laboratorio-islm-375-claro.webp)
+
+Todas las capturas de la plataforma, en [docs/capturas.md](docs/capturas.md).
+
 ## Uso
 
 ```bash

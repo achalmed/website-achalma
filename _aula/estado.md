@@ -44,7 +44,7 @@ local (2026-10-20), sin publicar; siguiente paso: el dictado de prueba con cuent
 - 2026-11-24 · dueño: autor · Para que la retroalimentación por distractor se vea con datos reales, los bancos de `econometria-i` necesitan sus `errores` por distractor (y las numéricas, `valor`): hoy 5 de 16 preguntas entran al repaso y ninguna trae `retro` (`docencia/estado.md` § Por hacer).
 - 2026-11-24 · dueño: director · Probar `/cursos/<curso>/repasar/` en un celular real con un lector de pantalla (TalkBack) y revisar, con los resultados de la prueba antes y después del curso, los intervalos 1, 3, 7, 14 y 30.
 
-- 2026-12-27 · dueño: director · Pasar Astro de 7.4.1 a 7.4.14: cierra dos avisos menores que no alcanzan al aula (sitio estático, sin `@astrojs/node`), pero desde la 7.4.2 exige Node 22.23.4 y el `node` de la laptop es 22.23.3. Ensayado con Node 24.18: los doce pubs compilan y sus páginas salen iguales. Vite ya quedó en 8.4.6 (aviso crítico GHSA-p4f5-76q4-ffq7). Los avisos de cheerio y svgo (parse5, domutils, css-what) no tienen aún versión que los cierre: solo leen contenido propio al construir.
+- 2026-12-27 · dueño: director · Los avisos de cheerio y svgo (parse5, domutils, css-what) no tienen aún versión que los cierre: solo leen contenido propio al construir. Volver a mirar con `npm audit`.
 
 ## Futuro
 

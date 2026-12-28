@@ -24,7 +24,7 @@ Todas las capturas de la plataforma, en [docs/capturas.md](docs/capturas.md).
 
 ```bash
 cd web/_aula                               # desde ~/Documents
-npm install                                # una vez; versiones exactas en package.json (Astro 7.4.1)
+npm install                                # una vez; versiones exactas en package.json (Astro 7.4.14; pide Node 22.23.4 o más)
 PUB=methodica npm run build                # → dist/methodica/        (unos 4 s)
 PUB=numerus-scriptum npm run build         # → dist/numerus-scriptum/ (unos 7 s)
 node scripts/enlaces.mjs dist/methodica    # enlaces internos rotos (sale 1 si hay alguno)
